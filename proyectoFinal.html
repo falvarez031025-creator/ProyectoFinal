@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nebula 42</title>
+    <link rel="stylesheet" href="proyectoFinal.css">
+</head>
+<body>
+
+    <!-- ==========================================
+        MENÚ DE NAVEGACIÓN
+        ========================================== -->
+    <nav id="menu-principal">
+    <a href="#encabezado" class="logo">
+        <img src="./img/logo.png" alt="Logo Nebula 42" style="height: 40px; display: block;">
+    </a>
+    
+    <ul class="nav-links">
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#galeria-seccion">Galería</a></li>
+        <li><a href="#contactoForm">Contacto</a></li>
+        <li><a href="#ubicacion-seccion">Ubicación</a></li>
+    </ul>
+</nav>
+    
+    <!-- ==========================================
+        ENCABEZADO
+        ========================================== -->
+    <header id="encabezado">
+    <h1 id="titulo">Nebula 42 Café</h1>
+    
+    <div id="descripcion">
+        <div class="columnas-contenedor">
+            <article class="columna">
+                <h3>Nuestra Esencia</h3>
+                <p>
+                    Nebula 42 Café es tranquilo, envolvente y ligeramente futurista. La iluminación tenue en tonos azul y violeta crea una sensación acogedora, mientras que la música ambiental electrónica suave y los efectos sonoros espaciales acompañan la experiencia sin resultar invasivos. Las mesas tienen pequeños detalles interactivos, como cartas holográficas decorativas y códigos QR con “misiones” o curiosidades astronómicas.
+                </p>
+            </article>
+
+            <article class="columna">
+                <h3>Nuestro Origen</h3>
+                <p>
+                    Nació de la idea de dos amigos apasionados por la astronomía y la ciencia ficción clásica, que soñaban con crear un lugar donde las personas pudieran desconectar del ritmo diario y sentirse dentro de una pequeña estación espacial perdida en el universo. El nombre “42” es un guiño a la cultura geek y a las grandes preguntas del universo.
+                </p>
+            </article>
+        </div>
+
+        <a href="https://maps.app.goo.gl/J81cho7ZxLWi9mKe8" class="btn-ubicacion-estilizado" target="_blank">
+            <span>📍</span> Ver nuestra ubicación
+        </a>
+    </div>
+</header>
+    
+    <!-- ==========================================
+        SECCIÓN DEL MENÚ INTERACTIVO
+        ========================================== -->
+    <section id="menu">
+        <button type="button" class="btn-menu" id="menu-bebidas">
+            <figure>
+                <img src="./img/cafe.png" alt="Bebidas">
+                <figcaption>Bebidas</figcaption>
+            </figure>
+        </button>
+
+        <button type="button" class="btn-menu" id="menu-pasteles">
+            <figure>
+                <img src="./img/pastel-negro.png" alt="Pasteles">
+                <figcaption>Pasteles</figcaption>
+            </figure>
+        </button>
+
+        <button type="button" class="btn-menu" id="menu-snacks">
+            <figure>
+                <img src="./img/snacks.png" alt="Snacks">
+                <figcaption>Snacks</figcaption>
+            </figure>
+        </button>
+
+        <button type="button" class="btn-menu" id="menu-completo">
+            <figure>
+                <img src="./img/menu.png" alt="Menú Completo">
+                <figcaption>Menú Completo</figcaption>
+            </figure>
+        </button>
+    </section>
+
+    <!-- ==========================================
+        VENTANA MODAL
+        ========================================== -->
+    <div id="miVentana" class="modal">
+        <div class="contenido-modal">
+            <span id="cerrarBtn" class="cerrar">×</span>
+            <h2 id="modalTitulo"></h2>
+            <p id="modalTexto"></p>
+        </div>
+    </div>
+    
+    <!-- ==========================================
+        SECCIÓN DE LA GALERÍA
+        ========================================== -->
+    <section id="galeria-seccion">
+        <h2>Explora Nebula 42</h2>
+        <div class="galeria-contenedor">
+            <figure class="galeria-item">
+                <img src="./img/cafeteria-fuera3.png" alt="Fachada retro-futurista de Nebula 42" class="galeria-foto">
+            </figure>
+            <figure class="galeria-item">
+                <img src="./img/cafeteria-fuera.png" alt="Zona de mesas con luces azul y violeta" class="galeria-foto">
+            </figure>
+            <figure class="galeria-item">
+                <img src="./img/cafeteria-fuera2.png" alt="Detalle de las cartas holográficas" class="galeria-foto">
+            </figure>
+            <figure class="galeria-item">
+                <img src="./img/cafeteria-barra.png" alt="Entrada de la estación espacial por la noche" class="galeria-foto">
+            </figure>
+            <figure class="galeria-item">
+                <img src="./img/cafeteria-mesera.png" alt="Barra de café con monitores antiguos" class="galeria-foto">
+            </figure>
+            <figure class="galeria-item">
+                <img src="./img/cafeteria-vip.png" alt="Zona de sillones cómodos para trabajar" class="galeria-foto">
+            </figure>
+        </div>
+    </section>
+    
+    <!-- ==========================================
+        SECCIÓN DEL FORMULARIO DE CONTACTO
+        ========================================== -->
+    <form action="" id="contactoForm">
+        <div class="contenedorForm">
+            <h2>Contactanos</h2>
+            <label for="nombre" class="nombre-label subTitulo">Nombre</label>
+            <input type="text" id="nombre" class="infoForm" required autocomplete="off">
+            <label for="email" class="email-label subTitulo">Correo Electrónico</label>
+            <input type="email" id="email" class="infoForm" required>
+            <label for="phone" class="phone-label subTitulo">Número de Teléfono</label>
+            <input type="tel" id="phone" class="infoForm" required pattern="[0-9]+">
+            <label for="mensaje" class="mensaje-label subTitulo">Mensaje</label>
+            <textarea placeholder="Escriba su mensaje aquí" id="mensaje" class="infoForm" required cols="3" rows="2"></textarea>
+            <input type="submit" value="Enviar información" id="enviar">
+        </div>
+    </form>
+    
+    <!-- ==========================================
+        SECCIÓN DE UBICACIÓN
+        ========================================== -->
+    <section id="ubicacion-seccion">
+        <h2>Nuestra Estación Terrenal</h2>
+        <p class="txt-ubicacion">Visítanos en nuestra base de operaciones espacial.</p>
+        <div class="mapa-contenedor">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.846828674926!2d-80.65461202515249!3d28.57436188672106!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88e74b95a365c6fd%3A0x8b7339f246f869dd!2sCentro%20espacial%20John%20F.%20Kennedy!5e0!3m2!1ses-419!2ses!4v1779833107329!5m2!1ses-419!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <!-- ==========================================
+        FOOTER
+        ========================================== -->
+    <footer id="footer-pie">
+        <hgroup id="footer">
+            <a href="#encabezado" class="logo"><img src="./img/logo.png" alt="Logo Nebula 42"></a>
+            <p>&copy; 2026 Nebula 42 Café - Estación Espacial</p>
+        </hgroup>
+        
+    </footer>
+    
+    <!-- ==========================================
+        CARGA DE ARCHIVOS JAVASCRIPT
+        ========================================== -->
+    <script src="./proyectoFinal.js"></script>
+    
+</body>
+</html>
